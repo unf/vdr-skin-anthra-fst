@@ -1,6 +1,6 @@
 <display id="audioTracks">
-	<window x1="0" x2="1920" y1="860" y2="1070" bpp="32"/>
-		<list x1="1350" x2="1920" y1="860" y2="1070">
+	<window x1="0" x2="1920" y1="745" y2="1070" bpp="32"/>
+		<list x1="1350" x2="1920" y1="745" y2="1070">
 			<item height="65"/>
 			<ellipse x1="0" x2="52" y1="6" y2="58"   arc="0" color="Background"/>
 			<rectangle x1="26" x2="570" y1="6" y2="58"  color="Background" />
